@@ -4,7 +4,7 @@
 The dataset was 100,000 rows 5.5% fraud rate. I split the data in 80/20 split. 80 for training and 20 for testing. This project was about 
 creating a machine learning model that detects financial fraud. It classifies each transaction as fraud or not fraud. I first cleaned
 the sample data to help the model get the best results it can. The model I used was random forest classifier. From all the available
-classification models this one yielded the best results. 
+classification models, this one yielded the best results. 
 
 ## Motivation
 Fraud is one of the biggest things that affects banks profit and reputability. When customers get scammed they lose trust in their banks
@@ -25,12 +25,12 @@ which can lead to churning. By creating a successful fraud model companies can a
     - 4th: I then trained the 80 percent with my random forest classifier pipeline and used GridSearchCV to find the best parameters
       and tested the model with the 20%.
     - 5th: I also made the threshold 45% instead of 50% for the best results since catching fraud matters more to a bank
-      than minimizing false alarms, even if it leads to some false alarms though I did try everything between this
+      than minimizing false alarms, even if it leads to some false alarms, though I did try everything between but this
       yielded the best results.
 
 ## Results
 *81% recall and 8% precision*
-- This means it catches 81% of those 5% which is recall but it has many transactions where it mistakenly identifies it as fraud which is the precision.
+- This means it catches 81% of those 5%, which is recall, but it has many transactions where it mistakenly identifies it as fraud which is the precision.
 - I have a 2x2 confusion matrix to map this finding, precision versus recall graph, and have two of the best fraud indicating columns even though the dataset did not have the best fraud indicators.
 ![2x2 confusion matrix](ML_fraud_detection_model/Visualizations/confusion_matrix.png)
 ![Precision vs Recall](ML_fraud_detection_model/Visualizations/Precision.V.Recall.png)
